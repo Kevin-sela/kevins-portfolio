@@ -29,6 +29,27 @@ export const projects: readonly Project[] = [
     featured: true
   },
   {
+    title: "E-TMS — Electronic Toll Booth Management System",
+    badge: "Case study · Web + Mobile",
+    description:
+      "Digital toll collection for a Ghanaian toll plaza: RFID and ANPR vehicle identification, prepaid billing, an assisted lane kiosk with a fail-safe gate override, exception handling, and an admin console for lanes, tariffs and reports, plus a driver app for balances and toll notices.",
+    tech: ["React", "TypeScript", "React Native", "Fastify", "Prisma"],
+    imageClass: "project-etms",
+    imageSrc: "/images/projects/etms/etms-desktop.webp",
+    href: "https://etms-admin.vercel.app",
+    domain: "etms-admin.vercel.app"
+  },
+  {
+    title: "Kevco eMart — Ecommerce Website Design",
+    badge: "UI/UX Design",
+    description:
+      "A concept for an all-in-one online store selling fresh groceries next to electronics, fashion, home and beauty. 36 linked desktop screens: sign-in with social login, a deal-led home page with floating banners, category filters, product pages, cart, checkout with delivery or pickup, order tracking, returns, vouchers and a membership.",
+    tech: ["UI Design", "UX Design", "Design Systems", "Prototyping"],
+    imageClass: "project-kevco-emart",
+    imageSrc: "/images/projects/kevco-emart/kevco-desktop.webp",
+    href: "/images/projects/kevco-emart/kevco-desktop.webp"
+  },
+  {
     title: "CyberSmart Workplace - Cybersecurity E-learning",
     badge: "Featured",
     description:
